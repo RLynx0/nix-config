@@ -2,7 +2,7 @@
   inputs = {
     # -- Official Nixpkgs Channels
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
-    nixkgs-stable.url = "github:nixos/nixpkgs/25.11";
+    nixpkgs-stable.url = "github:nixos/nixpkgs/25.11";
 
     # -- Community Modules
     home-manager.url = "github:nix-community/home-manager";

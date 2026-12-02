@@ -2,6 +2,7 @@
 {
   flake.nixosConfigurations.lynx-laptop = inputs.nixpkgs.lib.nixosSystem {
     modules = [ config.flake.modules.nixos.hostLynxLaptop ];
+    specialArgs = { inherit inputs; };
   };
 
   flake.modules.nixos.hostLynxLaptop = {
