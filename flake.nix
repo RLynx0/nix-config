@@ -2,10 +2,9 @@
   inputs = {
     # -- Official Nixpkgs Channels
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
-    nixpkgs-stable.url = "github:nixos/nixpkgs/25.11";
 
     # -- Community Modules
-    home-manager.url = "github:nix-community/home-manager";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
@@ -14,7 +13,7 @@
     noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/effcb9ffc33f7120cbc6cfc6c6527e9da763a0e9";
     noctalia-greeter.inputs.nixpkgs.follows = "nixpkgs";
 
-    stylix.url = "github:nix-community/stylix";
+    stylix.url = "github:nix-community/stylix/release-26.11";
     stylix.inputs.nixpkgs.follows = "nixpkgs";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
