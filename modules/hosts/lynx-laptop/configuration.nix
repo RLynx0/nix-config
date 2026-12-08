@@ -24,6 +24,7 @@
       creative
       lsps
       gaming
+      embedded-programming
     ];
 
     networking.hostName = "lynx-laptop";
