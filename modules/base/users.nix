@@ -8,6 +8,7 @@
         "audio"
         "input"
         "networkmanager"
+        "plugdev"
         "wheel"
       ];
       shell = pkgs.fish;
