@@ -12,16 +12,16 @@ inspired by [vimjoyer/nixconf](https://github.com/vimjoyer/nixconf). `flake.nix`
 contains inputs and the entry point; `import-tree` loads all Nix files under
 `modules/` as **flake-parts modules**, not directly as NixOS/HM modules.
 
-| Path | Responsibility |
-| --- | --- |
-| `modules/flake/` | Module registry, local package overlay, shared `meta`, systems, formatter and dev shell |
-| `pkgs/` | Local package definitions |
-| `modules/hosts/lynx-laptop/` | Host composition and generated hardware configuration |
-| `modules/base/` | Nix settings, locale, bootloader, networking, user and HM integration |
-| `modules/desktop/` | Hyprland/UWSM, Noctalia, greeter, audio, fonts, Stylix, cursor, keyboard, authentication and file manager |
-| `modules/hardware/` | AMD GPU/LACT, Bluetooth, eGPU sleep inhibitor and printing |
-| `modules/shell/`, `terminal/`, `editor/`, `cava.nix` | Home Manager programs and environment |
-| `modules/packages/` | CLI tools, language servers, apps, creative tools and gaming |
+| Path                                                 | Responsibility                                                                                            |
+|------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| `modules/flake/`                                     | Module registry, local package overlay, shared `meta`, systems, formatter and dev shell                   |
+| `pkgs/`                                              | Local package definitions                                                                                 |
+| `modules/hosts/lynx-laptop/`                         | Host composition and generated hardware configuration                                                     |
+| `modules/base/`                                      | Nix settings, locale, bootloader, networking, user and HM integration                                     |
+| `modules/desktop/`                                   | Hyprland/UWSM, Noctalia, greeter, audio, fonts, Stylix, cursor, keyboard, authentication and file manager |
+| `modules/hardware/`                                  | AMD GPU/LACT, Bluetooth, eGPU sleep inhibitor and printing                                                |
+| `modules/shell/`, `terminal/`, `editor/`, `cava.nix` | Home Manager programs and environment                                                                     |
+| `modules/packages/`                                  | CLI tools, language servers, apps, creative tools and gaming                                              |
 
 Features publish named modules under `flake.modules.nixos.<name>` and
 `flake.modules.homeManager.<name>`. Hosts compose them by name; `base` and
@@ -143,20 +143,20 @@ User environment variables, XDG paths and extra PATH entries are configured in
 
 ## Desktop controls
 
-| Binding | Noctalia action |
-| --- | --- |
-| MOD+Q | Session panel |
-| MOD+R | Application launcher |
-| MOD+CTRL+C | Clipboard history |
-| MOD+CTRL+E | Emoji launcher |
-| MOD+CTRL+L | Lock |
-| MOD+CTRL+ALT+L | Panic, lock, restore on unlock |
-| MOD+I | Caffeine toggle |
-| MOD+CTRL+S / W | Region / focused-output screenshot, both copied and saved |
-| MOD+CTRL+B | Toggle bars |
-| MOD+CTRL+H | Random wallpaper |
-| MOD+N / MOD+ALT+N | Dismiss notifications / open notification history |
-| MOD+CTRL+R | Restart Noctalia, EasyEffects, gamma relay and gammashift |
+| Binding           | Noctalia action                                           |
+|-------------------|-----------------------------------------------------------|
+| MOD+Q             | Session panel                                             |
+| MOD+R             | Application launcher                                      |
+| MOD+CTRL+C        | Clipboard history                                         |
+| MOD+CTRL+E        | Emoji launcher                                            |
+| MOD+CTRL+L        | Lock                                                      |
+| MOD+CTRL+ALT+L    | Panic, lock, restore on unlock                            |
+| MOD+I             | Caffeine toggle                                           |
+| MOD+CTRL+S / W    | Region / focused-output screenshot, both copied and saved |
+| MOD+CTRL+B        | Toggle bars                                               |
+| MOD+CTRL+H        | Random wallpaper                                          |
+| MOD+N / MOD+ALT+N | Dismiss notifications / open notification history         |
+| MOD+CTRL+R        | Restart Noctalia, EasyEffects, gamma relay and gammashift |
 
 Volume, brightness and media keys use `noctalia msg`, not brightnessctl,
 wpctl or playerctl. Noctalia's overdrive ceiling is **150%**, rather than the
