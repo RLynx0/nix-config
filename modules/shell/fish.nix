@@ -12,7 +12,18 @@
         shellAliases = {
           helix = "hx";
           icat = "kitty +kitten icat";
-          whats-my-motherfucking-name = "whoami";
+          updatedb = /* fish */ ''
+            sudo updatedb --verbose \
+            | awk -v c="$(tput cols)" '
+              { n++ }
+              n % 25000 ==0 {
+                gsub(/[^\x00-\x7F]/, "?")
+                rem = substr($0, c-3, 1)
+                printf "\r\033[K%s", substr($0, 0, c-3)
+                if (rem) printf "..."
+              }
+              END { printf "\r\033[K%d Files\n", n }'
+          '';
         };
         functions = {
           fish_greeting = /*fish*/''
