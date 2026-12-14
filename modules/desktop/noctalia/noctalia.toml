@@ -80,13 +80,13 @@ pre_action_fade_seconds = 0.0
 
 [location]
 address = "Siebenhaus, Austria"
-latitude = 47.930950000000003
+latitude = 47.93095
 longitude = 16.22748
 
 [lockscreen]
 allow_empty_password = false
-blur_intensity = 0.29999999999999999
-edge_smoothness = 0.28999999351799488
+blur_intensity = 0.3
+edge_smoothness = 0.2899999935179949
 enabled = true
 fingerprint = true
 grace_period_seconds = 1
@@ -158,9 +158,9 @@ widget_order = [
 
     [lockscreen_widgets.widget."lock-date@eDP-1"]
     box_height = 31.333333333333332
-    box_width = 626.66666666666663
+    box_width = 626.6666666666666
     cx = 564.0
-    cy = 69.629629629629633
+    cy = 69.62962962962963
     output = "eDP-1"
     rotation = 0.0
     type = "clock"
@@ -250,7 +250,7 @@ widget_order = [
     box_height = 107.92592592592592
     box_width = 417.77777777777777
     cx = 564.0
-    cy = 153.18518518518519
+    cy = 153.1851851851852
     output = "eDP-1"
     rotation = 0.0
     type = "clock"
@@ -296,10 +296,10 @@ widget_order = [
         title = "lynx"
 
     [lockscreen_widgets.widget."lock-user@eDP-1"]
-    box_height = 17.407407407407408
+    box_height = 17.40740740740741
     box_width = 139.25925925925927
     cx = 564.0
-    cy = 682.37037037037032
+    cy = 682.3703703703703
     output = "eDP-1"
     rotation = 0.0
     type = "label"
@@ -324,13 +324,13 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-audio_visualizer@DP-5".settings]
         background = false
-        bar_width = 0.20000000000000001
-        bloom_intensity = 0.70000000000000007
+        bar_width = 0.2
+        bloom_intensity = 0.7000000000000001
         ring_opacity = 0.0
         rotation_speed = 0.30000000000000004
         sensitivity = 1.0
         visualization_mode = "wave"
-        wave_thickness = 0.40000000000000002
+        wave_thickness = 0.4
 
     [lockscreen_widgets.widget."lockscreen-audio_visualizer@HDMI-A-1"]
     box_height = 864.0
@@ -345,13 +345,13 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-audio_visualizer@HDMI-A-1".settings]
         background = false
-        bar_width = 0.20000000000000001
-        bloom_intensity = 0.70000000000000007
+        bar_width = 0.2
+        bloom_intensity = 0.7000000000000001
         ring_opacity = 0.0
         rotation_speed = 0.30000000000000004
         sensitivity = 1.0
         visualization_mode = "wave"
-        wave_thickness = 0.40000000000000002
+        wave_thickness = 0.4
 
     [lockscreen_widgets.widget."lockscreen-audio_visualizer@eDP-1"]
     box_height = 672.0
@@ -366,13 +366,13 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-audio_visualizer@eDP-1".settings]
         background = false
-        bar_width = 0.20000000000000001
-        bloom_intensity = 0.70000000000000007
+        bar_width = 0.2
+        bloom_intensity = 0.7000000000000001
         ring_opacity = 0.0
         rotation_speed = 0.30000000000000004
         sensitivity = 1.0
         visualization_mode = "wave"
-        wave_thickness = 0.40000000000000002
+        wave_thickness = 0.4
 
     [lockscreen_widgets.widget."lockscreen-clock@DP-5"]
     box_height = 112.0
@@ -742,7 +742,7 @@ wallpaper_scheme = "soft"
 
 [wallpaper]
 directory = "/home/lynx/Personal/Pictures/wallpapers"
-edge_smoothness = 0.099999997764825821
+edge_smoothness = 0.09999999776482582
 transition = [ "disc" ]
 
     [wallpaper.default]
