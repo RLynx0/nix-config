@@ -103,7 +103,6 @@ hl.bind(ctrlMod .. " + S", hl.dsp.exec_cmd(screenshotArea))
 hl.bind(caltMod .. " + S", hl.dsp.exec_cmd(screenshotOutput))
 hl.bind(ctrlMod .. " + W", hl.dsp.exec_cmd(wallpaperSelector))
 hl.bind(ctrlMod .. " + C", hl.dsp.exec_cmd(clipboard))
-hl.bind(ctrlMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(ctrlMod .. " + L", hl.dsp.exec_cmd(lock))
 hl.bind(caltMod .. " + L", hl.dsp.exec_cmd(panicLock))
 hl.bind(ctrlMod .. " + Q", hl.dsp.exec_cmd(colorPicker))
@@ -128,10 +127,11 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(panicSwitch))
 hl.bind(maltMod .. " + D", hl.dsp.exec_cmd(panicForced))
 
 -- Essential app keybinds
+hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd(emojiSelector))
 hl.bind(mainMod .. " + MINUS", hl.dsp.exec_cmd(panelSelector))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(windowSelector))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menuToggle))
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(emojiSelector))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 
@@ -232,8 +232,6 @@ hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("shadowRealm"))
 hl.bind(moveMod .. " + S", hl.dsp.window.move({ workspace = "special:shadowRealm" }))
 hl.bind(maltMod .. " + S", hl.dsp.window.move({ workspace = "special:shadowRealm", follow = false }))
 
--- Scroll through existing workspaces with mainMod + scroll / ,.
+-- Scroll through existing workspaces with mainMod + scroll
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
-hl.bind(mainMod .. " + PERIOD",     hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + COMMA",      hl.dsp.focus({ workspace = "e-1" }))
