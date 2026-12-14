@@ -22,11 +22,10 @@
                 printf "\r\033[K%s", substr($0, 0, c-3)
                 if (rem) printf "..."
               }
-              END { printf "\r\033[K%d Files\n", n }'
-          '';
+              END { printf "\r\033[K%d Files\n", n }' '';
         };
         functions = {
-          fish_greeting = /*fish*/''
+          fish_greeting = /* fish */ ''
             if command -vq souls.sh
                 souls.sh -t darklynx m | awk '
                     BEGIN { print "" }
@@ -37,7 +36,7 @@
                 neofetch | neofetch | grep --color=never -oxE '^.+$'
             end
           '';
-          starship_transient_prompt_func = /*fish*/''
+          starship_transient_prompt_func = /* fish */ ''
             starship module character
           '';
         };
