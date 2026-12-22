@@ -42,5 +42,10 @@ eval "$(hyprctl monitors | awk '
 description="${description# }"
 
 new_scale="$(options | noctalia dmenu -p "Set scale for $monitor, currently at $scale")"
-[ "$new_scale" != "" ] && hyprctl eval 'hl.monitor({ output = "desc:'"$description"'", mode = "preferred", position = "'"$offset"'", scale = "'"$new_scale"'" })' \
-&& sleep 0.2 && noctalia msg osd-show zoom "$monitor scaled to $new_scale"
+[ "$new_scale" != "" ] && hyprctl eval '
+    hl.monitor({
+        output = "desc:'"$description"'",
+        mode = "preferred",
+        position = "'"$offset"'",
+        scale = "'"$new_scale"'"
+    })' && sleep 0.2 && noctalia msg osd-show zoom "$monitor scaled to $new_scale"
