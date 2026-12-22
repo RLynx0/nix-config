@@ -14,9 +14,10 @@
           icat = "kitty +kitten icat";
           updatedb = /* fish */ ''
             sudo updatedb --verbose \
-            | awk -v c="$(tput cols)" '
+            | awk -l time -v c="$(tput cols)" '
               { n++ }
-              n % 25000 ==0 {
+              gettimeofday() - l > 0.03 {
+                l = gettimeofday()
                 gsub(/[^\x00-\x7F]/, "?")
                 rem = substr($0, c-3, 1)
                 printf "\r\033[K%s", substr($0, 0, c-3)
