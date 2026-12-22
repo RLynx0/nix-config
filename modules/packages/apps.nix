@@ -23,9 +23,9 @@
       kdePackages.gwenview
       kdePackages.kdenlive
       libdvdcss
-      libreoffice
       obs-studio
       obsidian
+      onlyoffice-desktopeditors
       spotify
       thunderbird
       uhk-agent
