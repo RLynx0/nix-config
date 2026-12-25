@@ -36,18 +36,10 @@ delta="10"
 # get options and overwrite variables
 while getopts "d:prih" arg; do
   case $arg in
-  d)
-    delta="$OPTARG"
-    ;;
-  r)
-    restore_only="yes"
-    ;;
-  p)
-    force_panic="yes"
-    ;;
-  i)
-    output_info="yes"
-    ;;
+  d) delta="$OPTARG"    ;;
+  r) restore_only="yes" ;;
+  p) force_panic="yes"  ;;
+  i) output_info="yes"  ;;
   *)
     echo "Usage: $(basename $0) [OPTIONS]"
     printf "\nOptions:\n"
