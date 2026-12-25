@@ -40,6 +40,7 @@
         SCREENRC = "${configHome}/screen/screenrc";
         SCREENDIR = "$XDG_RUNTIME_DIR/screen";
         STACK_XDG = "1";
+        VEGRANT_HOME = "${dataHome}/vagrant";
         W3M_DIR = "${dataHome}/w3m";
         WGETRC = "${configHome}/wgetrc";
         WINEPREFIX = "${dataHome}/wine";
