@@ -20,6 +20,7 @@
       typst
       unzip
       wget
+      xdg-ninja
     ];
   };
 }
