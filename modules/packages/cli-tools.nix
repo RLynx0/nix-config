@@ -7,6 +7,7 @@
       ffmpeg
       gh
       git
+      github-copilot-cli
       htop
       jq
       just
