@@ -7,24 +7,25 @@
 
   flake.modules.nixos.hostLynxLaptop = {
     imports = with config.flake.modules.nixos; [
-      hostLynxLaptopHardware
-      base
-      desktop
       amdGpu
+      apps
+      base
       bluetooth
-      egpu
-      printing
-      shell
-      kitty
-      helix
-      zellij
       cava
       cliTools
-      apps
       creative
-      lsps
-      gaming
+      desktop
+      egpu
       embedded-programming
+      gaming
+      helix
+      hostLynxLaptopHardware
+      kitty
+      lsps
+      printing
+      samba
+      shell
+      zellij
     ];
 
     networking.hostName = "lynx-laptop";

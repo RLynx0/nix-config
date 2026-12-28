@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ ... }:
 {
   flake.modules.nixos.amdGpu = { pkgs, ... }: {
     hardware.graphics.enable = true;
