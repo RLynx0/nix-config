@@ -11,6 +11,8 @@
       unofficial-homestuck-collection
     ];
 
+    hardware.xpadneo.enable = true;
+
     programs.gamemode.enable = true;
     programs.steam = {
       enable = true;
